@@ -1,0 +1,60 @@
+<?php
+
+namespace App\Filament\Admin\Resources\Blogs\Schemas;
+
+use Filament\Forms\Components\FileUpload;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
+use Filament\Schemas\Schema;
+use Filament\Forms\Components\Select;
+use illuminate\Support\Str;
+
+class BlogForm
+{
+    public static function configure(Schema $schema): Schema
+    {
+        return $schema
+            ->components([
+                TextInput::make('title')
+                    ->required()
+                    ->maxLength(255),
+                Textarea::make('content')
+                    ->required()
+                    ->columnSpanFull()
+                    ->maxLength(65535),
+                FileUpload::make('image')
+                    ->label('Image')
+                    ->image()
+                    ->imagePreviewHeight('200')
+                    ->disk('public')
+                    ->directory('blogs')
+                    ->visibility('public')
+                    ->maxSize(5120)
+                    ->required(),
+                Select::make('tags')
+                    ->multiple()
+                    ->relationship('tags', 'name'),
+                Select::make('user_id')
+                    ->label('Author')
+                    ->relationship('user', 'name')
+                    ->searchable()
+                    ->required(),
+                Select::make('category_id')
+                    ->label('Category')
+                    ->relationship('category', 'name')
+                    ->searchable()
+                    ->required(),
+                Select::make('status')
+                    ->options([
+                        'draft' => 'Draft',
+                        'published' => 'Published',
+                    ])
+                    ->default('draft')
+                    ->required(),
+                TextInput::make('slug')
+                    ->required()
+                    ->unique(ignoreRecord: true)
+                    ->maxLength(255),
+                            ]);
+    }
+}

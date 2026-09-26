@@ -1,0 +1,33 @@
+<?php
+
+namespace App\View\Components;
+
+use Closure;
+use Illuminate\Contracts\View\View;
+use Illuminate\View\Component;
+
+class blogcard extends Component
+{
+    /**
+     * Create a new component instance.
+     */
+    public function __construct(
+    
+        public string $title = '',
+        public ?string $image = null,
+        public ?string $tag = null,
+        public ?string $category = null,
+        public string $content = '',
+        public ?string $userName = null,
+        public string $slug,
+    )
+    {}
+
+    /**
+     * Get the view / contents that represent the component.
+     */
+    public function render(): View|Closure|string
+    {
+        return view('components.blogcard');
+    }
+}
