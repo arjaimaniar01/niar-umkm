@@ -13,7 +13,6 @@
             <!-- Badge -->
             <div
               class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm tracking-wide uppercase mb-space-md shadow-sm">
-              <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
               <span>Wawasan Bisnis Nusantara</span>
             </div>
             <!-- Headline -->

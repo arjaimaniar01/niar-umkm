@@ -8,10 +8,10 @@
         data-active-classes="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md rounded-full px-space-md py-space-xs">
             <a
                 class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-full"
-                data-path="layanan" href="#">Layanan</a>
-            <a
+                data-path="layanan" href="/layanan">Layanan</a>
+             <a
                 class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-full"
-                data-path="solusi" href="#">Solusi</a>
+                data-path="tentang-kami" href="/harga">Harga</a>
             <a
                 class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-full"
                 data-path="portfolio" href="/portfolio">Portfolio</a>
@@ -20,7 +20,8 @@
                 data-path="artikel" href="/artikel">Artikel</a>
             <a
                 class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-full"
-                data-path="tentang-kami" href="#">Tentang Kami</a>
+                data-path="tentang-kami" href="/tentang-kami">Tentang Kami</a>
+
       </nav>
       <div class="flex items-center gap-space-md"><a
           class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-space-sm rounded-lg hover:bg-primary transition-all shadow-[0_2px_4px_rgba(17,17,17,0.04)]"

@@ -7,7 +7,6 @@
             <div class="max-w-[1200px] mx-auto px-6 text-center flex flex-col items-center">
                 <div
                     class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm tracking-wider uppercase mb-space-md">
-                    <span class="w-2 h-2 rounded-full bg-primary-container"></span>
                     Our Work
                 </div>
                 <h1 class="font-display text-display max-w-3xl text-on-surface tracking-tight mb-space-md">

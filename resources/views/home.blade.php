@@ -15,8 +15,7 @@
             <div class="lg:col-span-6 flex flex-col items-start gap-space-md">
               <div
                 class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm tracking-wide uppercase">
-                <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
-                Digital Solutions for Business
+                 Digital Solutions for Business
               </div>
               <h1
                 class="font-display text-headline-xl lg:text-display text-on-surface font-extrabold tracking-tight leading-tight">
@@ -175,7 +174,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
             <!-- Card 1 -->
             <a class="group bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
-              href="#toko-online">
+              href="/layanan#deep-ecommerce">
               <div>
                 <div
                   class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container mb-space-lg group-hover:scale-110 transition-transform">
@@ -196,7 +195,7 @@
             </a>
             <!-- Card 2 -->
             <a class="group bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between"
-              href="#company-profile">
+              href="/layanan#deep-ecommerce">
               <div>
                 <div
                   class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container mb-space-lg group-hover:scale-110 transition-transform">
