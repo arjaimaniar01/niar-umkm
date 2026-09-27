@@ -8,6 +8,7 @@ use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
 use Filament\Forms\Components\Select;
 use illuminate\Support\Str;
+use Filament\Forms\Components\RichEditor;
 
 class BlogForm
 {
@@ -18,10 +19,16 @@ class BlogForm
                 TextInput::make('title')
                     ->required()
                     ->maxLength(255),
-                Textarea::make('content')
+                RichEditor::make('content')
                     ->required()
-                    ->columnSpanFull()
-                    ->maxLength(65535),
+                    ->fileAttachmentsDisk('public')
+                    ->fileAttachmentsDirectory('blog-attachments')
+                    ->fileAttachmentsVisibility('public')
+                    ->columnSpanFull(),
+                // Textarea::make('content')
+                //     ->required()
+                //     ->columnSpanFull()
+                //     ->maxLength(65535),
                 FileUpload::make('image')
                     ->label('Image')
                     ->image()

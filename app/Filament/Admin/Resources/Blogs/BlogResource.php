@@ -10,7 +10,6 @@ use App\Filament\Admin\Resources\Blogs\Tables\BlogsTable;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Columns\ImageColumn;
 
-
 use App\Models\Blog;
 use BackedEnum;
 use Filament\Resources\Resource;

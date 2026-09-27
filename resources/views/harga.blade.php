@@ -167,12 +167,6 @@
             <!-- CARD 02: E-COMMERCE (RECOMMENDED) -->
             <div
               class="bg-surface-container-lowest rounded-xl p-space-xl flex flex-col justify-between shadow-xl relative hover:-translate-y-1 transition-all">
-              <!-- Top Badge -->
-              <div
-                class="bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-widest px-space-md py-1 rounded-full absolute -top-3.5 left-1/2 -translate-x-1/2 shadow flex items-center gap-1">
-                <span class="material-symbols-outlined text-[14px]">star</span>
-                RECOMMENDED
-              </div>
               <div>
                 <div class="flex items-center justify-between">
                   <span
