@@ -41,43 +41,11 @@
               </div>
             </div>
             <!-- Category Filter Chips -->
-            <div class="w-full mt-space-lg flex flex-wrap items-center justify-center gap-space-xs sm:gap-space-sm"
+            <div id="blogposts" class="w-full mt-space-lg flex flex-wrap items-center justify-center gap-space-xs sm:gap-space-sm"
               id="category-chips">
-              <button
-                class="category-chip px-space-lg py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary shadow-sm hover:opacity-95 transition-all"
-                data-filter="all">
-                Semua
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="website">
-                Website
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="toko-online">
-                Toko Online
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="pos">
-                POS
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="automation">
-                Automation
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="ai-chatbot">
-                AI Chatbot
-              </button>
-              <button
-                class="category-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all shadow-[0_1px_3px_rgba(0,0,0,0.04)]"
-                data-filter="bisnis-digital">
-                Bisnis Digital
-              </button>
+              @foreach ($categories as $category)
+                        <x-blogcategoryfilter :category="$category" />
+                    @endforeach
             </div>
           </div>
         </section>
@@ -85,7 +53,7 @@
         <section class="w-full max-w-[1240px] mx-auto px-gutter pb-space-3xl mt-10">
           <!-- Grid Cards -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg" id="article-grid">
-            <!-- CARD 1: WEBSITE -->
+            <!-- CARDS -->
             @foreach ($blogs as $blog)
                     <x-blogcard 
                     :title="$blog->title" 

@@ -20,11 +20,11 @@ class Project extends Model
         'link',
     ];
 
-    public function category()
+    public function categoryProject()
     {
         return $this->belongsTo(
-            categoryproject::class,
-            'category_project_id');
+            Categoryproject::class,
+            'Category_project_id');
     }
 
 }

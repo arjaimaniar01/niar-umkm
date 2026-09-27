@@ -4,7 +4,7 @@ namespace Database\Factories;
 
 use App\Models\project;
 use Illuminate\Database\Eloquent\Factories\Factory;
-
+use App\Models\categoryproject;
 /**
  * @extends Factory<project>
  */
@@ -18,10 +18,11 @@ class projectFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $name,
+            'name' => fake()->words(3, true),
             'description' => fake()->paragraph(),
             'image' => fake()->imageUrl(),
-            'categoryproject' => Categoryproject::factory(),
+            'category_project_id' => categoryproject::factory(),
+            'link' => fake()->url(),
     
         ];
     }

@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-class categoryproject extends Model
+class Categoryproject extends Model
 {
      use HasFactory;
 
@@ -15,7 +15,7 @@ class categoryproject extends Model
         'slug',
     ];
 
-    public function categoryprojects()
+    public function Categoryprojects()
     {
         return $this->hasMany(
             Project::class,

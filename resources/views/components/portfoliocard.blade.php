@@ -1,0 +1,36 @@
+@props(['project'])
+
+<article
+    class="lesson-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+    data-grade="12">
+    <div class="relative aspect-video overflow-hidden bg-surface-container-high">
+        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            data-alt=""
+            src="{{ asset('storage/' . $project->image) }}" />
+        <div class="absolute top-3 left-3">
+            
+        </div>
+        <div
+            class="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-md bg-surface/90 text-on-surface font-badge-tag text-badge-tag backdrop-blur-sm">
+            {{ $project->categoryProject?->name }}
+        </div>
+    </div>
+    <div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md border border-[1px]">
+        <div class="space-y-2">
+            <h3
+                class="font-headline-xs text-headline-sm text-on-surface font-bold leading-snug group-hover:text-primary transition-colors">
+               {{ $project->name }}
+            </h3>
+            <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                {{ $project->description }}
+            </p>
+        </div>
+        <div class="pt-space-sm space-y-space-sm">
+            <a class="w-full h-11 rounded-xl bg-primary/10 hover:bg-primary hover:text-on-primary text-primary font-label-ui text-label-ui flex items-center justify-center gap-2 transition-all"
+                href="{{ $project->link }}" target="blank">
+                <span class="text-sm">{{ $project->link }}</span>
+                <span class="material-symbols-outlined text-[10px]">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+</article>

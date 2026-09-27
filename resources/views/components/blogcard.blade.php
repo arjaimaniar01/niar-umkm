@@ -1,3 +1,5 @@
+@props(['blog'])
+
 <article
     class="lesson-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
     data-grade="12">
