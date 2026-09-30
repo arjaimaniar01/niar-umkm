@@ -62,7 +62,7 @@
             @endif
 
 
-            <article>
+            <article class="prose max-w-none [&_p:empty]:min-h-[1.5em]">
                 {!! $blog->content !!}
             </article>
 

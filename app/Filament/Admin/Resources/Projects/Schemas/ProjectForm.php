@@ -31,7 +31,7 @@ class ProjectForm
                     ->maxLength(65535),
                 Select::make('category_project_id')
                     ->label('Category')
-                    ->relationship('category', 'name')
+                    ->relationship('categoryproject', 'name')
                     ->searchable()
                     ->preload()
                     ->required(),

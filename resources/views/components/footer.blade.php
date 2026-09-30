@@ -3,7 +3,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-2xl">
         <div class="flex flex-col gap-space-md">
           <div class="flex items-center gap-space-sm"><span
-              class="font-headline-sm text-headline-sm text-on-surface font-bold">Nusantara Digital Agency</span></div>
+              class="font-headline-sm text-headline-sm text-on-surface font-bold">UMKM Web Kita</span></div>
           <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Mitra transformasi teknologi
             terpercaya untuk UMKM Indonesia. Membangun fondasi software, website, dan sistem digital tangguh yang siap
             mendorong akselerasi bisnis nasional.</p>
@@ -14,26 +14,27 @@
         <div class="flex flex-col gap-space-sm">
           <h4 class="font-label-md text-label-md text-on-surface font-bold tracking-wide uppercase mb-space-xs">Layanan
             Utama</h4><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Pengembangan Website &amp; Portal</a><a
+            data-path="layanan" href="#">Pengembangan Website &amp; Portal</a>
+            <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Aplikasi SaaS &amp; POS Bisnis</a><a
+            data-path="layanan" href="#">Chatbot AI</a>
+            <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Integrasi Payment Gateway</a><a
-            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Otomasi Operasional Bisnis</a><a
+            data-path="layanan" href="#">Otomasi Operasional Bisnis</a>
+            <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
             data-path="layanan" href="#">Audit &amp; Optimasi Kecepatan</a>
         </div>
         <div class="flex flex-col gap-space-sm">
           <h4 class="font-label-md text-label-md text-on-surface font-bold tracking-wide uppercase mb-space-xs">Navigasi
           </h4><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="tentang" href="#">Tentang Kami</a><a
+            data-path="tentang" href="/tentang-kami">Tentang Kami</a>
+            <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="portfolio" href="#">Studi Kasus &amp; Portofolio</a><a
+            data-path="portfolio" href="/portfolio">Studi Kasus &amp; Portofolio</a>
+            <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="solusi" href="#">Solusi Skala UMKM</a><a
-            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="artikel" href="#">Wawasan &amp; Artikel Digital</a><a
+            data-path="artikel" href="/artikel">Wawasan &amp; Artikel Digital</a><a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
             data-path="konsultasi-gratis" href="#">Jadwalkan Diskusi</a>
         </div>
@@ -55,7 +56,7 @@
         </div>
       </div>
       <div class="pt-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md">
-        <p class="font-body-sm text-body-sm text-tertiary">© 2024 Nusantara Digital Agency. Hak Cipta Dilindungi
+        <p class="font-body-sm text-body-sm text-tertiary">© 2024 UMKM Web Kita. Hak Cipta Dilindungi
           Undang-Undang. Mendukung UMKM Go-Digital.</p>
         <div class="flex items-center gap-space-lg"><a
             class="font-body-sm text-body-sm text-tertiary hover:text-on-surface transition-colors"

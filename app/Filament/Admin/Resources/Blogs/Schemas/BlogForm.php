@@ -25,10 +25,6 @@ class BlogForm
                     ->fileAttachmentsDirectory('blog-attachments')
                     ->fileAttachmentsVisibility('public')
                     ->columnSpanFull(),
-                // Textarea::make('content')
-                //     ->required()
-                //     ->columnSpanFull()
-                //     ->maxLength(65535),
                 FileUpload::make('image')
                     ->label('Image')
                     ->image()

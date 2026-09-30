@@ -53,7 +53,7 @@
 
     @include('components.navbar')
 
-    <main class="max-w-screen-xl mx-auto px-4 py-20">
+    <main class="max-w-full mx-auto px-4 py-20">
         @yield('content')
     </main>
 
