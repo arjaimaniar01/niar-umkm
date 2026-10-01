@@ -34,9 +34,9 @@
                   Konsultasi Gratis
                 </a>
                 <a class="inline-flex items-center justify-center gap-space-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md px-space-lg py-3.5 rounded-lg transition-colors"
-                  href="#solusi">
+                  href="/layanan">
                   <span class="material-symbols-outlined text-[20px]">explore</span>
-                  Lihat Solusi
+                  Lihat Layanan
                 </a>
               </div>
               <div
@@ -320,246 +320,37 @@
           </div>
         </div>
       </section>
-
-    <!-- SERVICE 05: BUSINESS AUTOMATION & WORKFLOW -->
-      <section class="w-full py-space-3xl bg-white" id="automation">
-        <div class="max-w-[1200px] mx-auto px-gutter">
-          <div class="text-center max-w-2xl mx-auto mb-space-2xl">
+<!-- our mission -->
+      <section class="w-full bg-[#111111] py-space-3xl text-surface-container-lowest">
+        <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-7">
             <span
-              class="font-label-sm text-label-sm tracking-widest uppercase font-bold text-primary-container block mb-space-xs">05
-              • Business Automation</span>
-            <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Kurangi Pekerjaan
-              Manual dengan Business Automation</h2>
-            <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
-              Hubungkan sistem kasir, toko online, database gudang, dan customer service untuk memproses ribuan data
-              tanpa keterlibatan manual yang berisiko human error.
+              class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container/20 text-primary-container font-label-sm uppercase tracking-wider mb-4">
+              OUR MISSION
+            </span>
+            <h2 class="font-headline-xl text-headline-xl text-surface-container-lowest tracking-tight mb-6">
+              Membuat Teknologi Lebih Mudah Diakses oleh Bisnis yang Sedang Bertumbuh
+            </h2>
+            <p class="font-body-lg text-body-lg text-surface-variant/90 leading-relaxed max-w-xl">
+              Misi kami adalah membantu UMKM dan bisnis memanfaatkan teknologi untuk bekerja lebih efisien, memberikan
+              pengalaman pelanggan yang lebih baik, dan membangun fondasi digital yang dapat berkembang bersama bisnis.
             </p>
           </div>
-          <!-- Diagram Flow Card -->
-          <div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm mb-space-2xl">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-space-md relative">
-              <!-- Step 1 -->
-              <div class="flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-low">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary-fixed text-primary-container flex items-center justify-center mb-space-sm font-bold">
-                  1
-                </div>
-                <h5 class="font-title-md text-title-md text-on-surface font-bold mb-1">Pesanan Masuk</h5>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">Dari Website, WhatsApp atau Kasir POS
-                  gerai.</p>
-              </div>
-              <!-- Step 2 -->
-              <div class="flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-low">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary-fixed text-primary-container flex items-center justify-center mb-space-sm font-bold">
-                  2
-                </div>
-                <h5 class="font-title-md text-title-md text-on-surface font-bold mb-1">Cek Pembayaran</h5>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">Mutasi otomatis bank / QRIS memverifikasi
-                  dana seketika.</p>
-              </div>
-              <!-- Step 3 -->
-              <div class="flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-low">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary-fixed text-primary-container flex items-center justify-center mb-space-sm font-bold">
-                  3
-                </div>
-                <h5 class="font-title-md text-title-md text-on-surface font-bold mb-1">Sinkronisasi Gudang</h5>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">Stok terpotong otomatis dan label
-                  pengiriman tercetak.</p>
-              </div>
-              <!-- Step 4 -->
-              <div class="flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-low">
-                <div
-                  class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center mb-space-sm font-bold">
-                  4
-                </div>
-                <h5 class="font-title-md text-title-md text-on-surface font-bold mb-1">Kirim Resi &amp; Invoice</h5>
-                <p class="font-body-sm text-body-sm text-on-surface-variant">WhatsApp otomatis mengirim PDF invoice dan
-                  nomor pelacakan kurir.</p>
-              </div>
-            </div>
-            <div class="mt-space-xl text-center">
-              <a class="inline-flex items-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-xl py-3 rounded-lg shadow-sm transition-all"
-                href="https://wa.me/62812000000">
-                Otomatiskan Bisnis Anda Sekarang <span
-                  class="material-symbols-outlined text-[18px]">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- SERVICE 06: AI CHATBOT CS 24/7 -->
-      <section class="w-full py-space-3xl bg-surface-container-lowest" id="chatbot">
-        <div class="max-w-[1200px] mx-auto px-gutter">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
-            <!-- Left Visual: Chat Simulation -->
-            <div class="lg:col-span-6 bg-surface-container-low p-space-lg rounded-2xl shadow-sm">
-              <div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
-                <!-- WA Header -->
-                <div class="bg-[#075E54] text-white p-space-sm flex items-center justify-between">
-                  <div class="flex items-center gap-space-sm">
-                    <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-bold">
-                      <span class="material-symbols-outlined text-[20px]">smart_toy</span>
-                    </div>
-                    <div>
-                      <h5 class="font-label-md text-label-md font-bold leading-tight">Asisten AI Nusantara</h5>
-                      <p class="text-[11px] text-white/80">Online 24 Jam • Respon Instan</p>
-                    </div>
-                  </div>
-                  <span class="material-symbols-outlined text-white/80 text-[20px]">more_vert</span>
-                </div>
-                <!-- Chat Body -->
-                <div class="p-space-md space-y-space-sm bg-[#EFE7DD] text-on-surface font-body-sm text-body-sm">
-                  <!-- Customer -->
-                  <div class="flex justify-end">
-                    <div class="bg-[#E7FFDB] p-space-sm rounded-lg max-w-xs shadow-sm">
-                      <p>Malam min, mau tanya kemeja batik warna biru navynya masih ada ukuran XL?</p>
-                      <span class="text-[10px] text-on-surface-variant float-right mt-1">21:14</span>
-                    </div>
-                  </div>
-                  <!-- AI Response -->
-                  <div class="flex justify-start">
-                    <div class="bg-surface-container-lowest p-space-sm rounded-lg max-w-sm shadow-sm">
-                      <p>Halo Kak! Batik Parang Navy ukuran <strong>XL masih ready 4 pcs</strong> di gudang kami.</p>
-                      <p class="mt-1">Harga promo hari ini Rp185.000 (diskon 15%). Apakah ingin kami kirimkan link
-                        checkout QRIS langsung?</p>
-                      <span class="text-[10px] text-on-surface-variant float-right mt-1">21:14 • Dijawab oleh AI</span>
-                    </div>
-                  </div>
-                  <!-- Customer -->
-                  <div class="flex justify-end">
-                    <div class="bg-[#E7FFDB] p-space-sm rounded-lg max-w-xs shadow-sm">
-                      <p>Mau dong min, langsung bayar sekarang ya.</p>
-                      <span class="text-[10px] text-on-surface-variant float-right mt-1">21:15</span>
-                    </div>
-                  </div>
-                  <!-- AI Invoice -->
-                  <div class="flex justify-start">
-                    <div class="bg-surface-container-lowest p-space-sm rounded-lg max-w-sm shadow-sm">
-                      <p class="font-semibold text-primary">Pesanan #BTK-109 Siap!</p>
-                      <p class="mt-1 text-xs">Silakan scan kode QRIS berikut atau klik tautan pembayaran aman
-                        terverifikasi.</p>
-                      <div class="mt-2 p-2 rounded bg-surface-container flex items-center justify-between">
-                        <span class="font-bold">Total: Rp185.000</span>
-                        <span class="text-xs bg-primary-container text-white px-2 py-1 rounded">Bayar QRIS</span>
-                      </div>
-                      <span class="text-[10px] text-on-surface-variant float-right mt-1">21:15</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- Right Content -->
-            <div class="lg:col-span-6 flex flex-col gap-space-md">
-              <div
-                class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm w-fit font-bold">
-                06 • Customer Service Cerdas
-              </div>
-              <h3 class="font-headline-lg text-headline-lg text-on-surface font-bold">AI Chatbot Pintar untuk Customer
-                Service 24/7</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-                Tingkatkan rasio closing penjualan dan tangani ratusan pertanyaan calon konsumen secara serentak tanpa
-                jeda tunggu. Model AI dilatih khusus memahami katalog, FAQ, dan karakter bahasa bisnis Anda.
-              </p>
-              <div class="space-y-space-sm pt-space-xs">
-                <div class="flex items-start gap-space-sm">
-                  <span
-                    class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[16px]">check</span>
-                  </span>
-                  <div>
-                    <strong class="font-label-md text-label-md text-on-surface block">Bahasa Indonesia Santun &amp;
-                      Luwes</strong>
-                    <p class="font-body-sm text-body-sm text-on-surface-variant">Menjawab dengan tone of voice ramah,
-                      luwes, dan solutif layaknya admin berpengalaman.</p>
-                  </div>
-                </div>
-                <div class="flex items-start gap-space-sm">
-                  <span
-                    class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[16px]">check</span>
-                  </span>
-                  <div>
-                    <strong class="font-label-md text-label-md text-on-surface block">Integrasi Resmi WhatsApp Cloud
-                      API</strong>
-                    <p class="font-body-sm text-body-sm text-on-surface-variant">Aman dari risiko banned nomor, centang
-                      hijau terverifikasi, dan multi-admin human handoff.</p>
-                  </div>
-                </div>
-                <div class="flex items-start gap-space-sm">
-                  <span
-                    class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[16px]">check</span>
-                  </span>
-                  <div>
-                    <strong class="font-label-md text-label-md text-on-surface block">Generasi Invoice &amp; Link Bayar
-                      Seketika</strong>
-                    <p class="font-body-sm text-body-sm text-on-surface-variant">Langsung mengubah obrolan konsultasi
-                      menjadi konversi transaksi pembayaran sukses.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="pt-space-xs">
-                <a class="inline-flex items-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-lg py-3 rounded-lg shadow-sm transition-all"
-                  href="https://wa.me/62812000000">
-                  Coba Demo AI Chatbot Sekarang →
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- HIGH CONVERSION WHATSAPP CTA -->
-      <section class="w-full py-space-3xl bg-surface-container-low">
-        <div class="max-w-[1200px] mx-auto px-gutter">
+          <!-- Right Column: Big Typography -->
           <div
-            class="bg-inverse-surface rounded-3xl p-space-xl md:p-space-3xl text-center text-inverse-on-surface relative overflow-hidden shadow-2xl">
-            <div
-              class="absolute -top-24 -left-24 w-80 h-80 bg-primary-container/20 rounded-full blur-3xl pointer-events-none">
-            </div>
-            <div
-              class="absolute -bottom-24 -right-24 w-80 h-80 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none">
-            </div>
-            <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center gap-space-md">
-              <span
-                class="inline-flex items-center gap-2 px-space-md py-1 rounded-full bg-[#2a2a2a] text-secondary-fixed-dim font-label-sm text-label-sm uppercase tracking-wider font-bold">
-                <span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
-                Respon Cepat &lt; 15 Menit di Jam Kerja
-              </span>
-              <h2
-                class="font-display text-headline-lg lg:text-headline-xl font-bold tracking-tight text-surface-container-lowest">
-                Siap Mengembangkan Bisnis Anda ke Ranah Digital?
-              </h2>
-              <p class="font-body-lg text-body-lg text-surface-variant/80">
-                Diskusikan tantangan operasional dan target penjualan bisnis Anda bersama tim konsultan teknologi
-                Nusantara Digital Agency secara gratis tanpa ikatan.
-              </p>
-              <div class="pt-space-sm w-full sm:w-auto">
-                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-2xl py-4 rounded-xl shadow-xl shadow-primary-container/25 text-base font-bold transition-all"
-                  href="https://wa.me/62812000000" target="_blank">
-                  <span class="material-symbols-outlined text-[24px]">chat</span>
-                  Chat WhatsApp - Bebas Biaya Konsultasi
-                </a>
-              </div>
-              <div
-                class="flex flex-wrap items-center justify-center gap-y-2 gap-x-space-lg pt-space-md text-surface-variant/70 font-label-sm text-label-sm">
-                <span class="flex items-center gap-1.5">
-                  <span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">verified</span>
-                  Garansi Pasca-Rilis 30 Hari
-                </span>
-                <span class="flex items-center gap-1.5">
-                  <span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">lock</span>
-                  100% Hak Milik Source Code &amp; Aset
-                </span>
-                <span class="flex items-center gap-1.5">
-                  <span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">price_check</span>
-                  Transparan Tanpa Biaya Tersembunyi
-                </span>
-              </div>
-            </div>
+            class="lg:col-span-5 flex flex-col justify-center items-start lg:pl-12 lg:bg-gradient-to-r lg:from-surface-container/10 lg:to-transparent py-4">
+            <span class="font-display text-5xl lg:text-6xl font-extrabold text-surface-container-lowest tracking-tight">
+              Build.
+            </span>
+            <span class="font-display text-5xl lg:text-6xl font-extrabold text-primary-container tracking-tight my-2">
+              Automate.
+            </span>
+            <span class="font-display text-5xl lg:text-6xl font-extrabold text-surface-container-lowest tracking-tight">
+              Grow.
+            </span>
           </div>
         </div>
       </section>
+      
 @endsection

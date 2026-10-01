@@ -7,10 +7,13 @@ use App\Models\Category;
 use App\Models\Tag;
 use App\Models\Project;
 use App\Models\Categoryproject;
+use Artesaos\SEOTools\Facades\SEOTools;
 
 use App\Http\Controllers\CategoryController;
 
 Route::get('/', function () {
+    SEOTools::setTitle('UMKM Web Kita');
+    SEOTools::setDescription('Website resmi UMKM Web Kita');
     return view('home');
 });
 
@@ -44,16 +47,6 @@ Route::get('/harga', function () {
     return view('harga');
 });
 
-// Route::get('/artikel', function () {
-//     $blogs = Blog::with([
-//         'user',
-//         'category',
-//         'tags'
-//     ])->get();
-
-//     return view('artikelpage', compact('blogs'));
-// });
-
 Route::get('/artikel', function (Request $request) {
     //contoh:artikel?kategori=laravel
     $kategori = $request->query('kategori');
@@ -84,6 +77,20 @@ Route::get('/blog/{slug}', function ($slug) {
       ->latest()
       ->take(5)
       ->get();
+
+     // SEO
+    SEOTools::setTitle($blog->title);
+
+    SEOTools::setDescription(
+        Str::limit(strip_tags($blog->content), 160)
+    );
+
+    // Open Graph
+    SEOTools::opengraph()->setTitle($blog->title);
+
+    SEOTools::opengraph()->setDescription(
+        Str::limit(strip_tags($blog->content), 160)
+    );
 
     return view ('singleblog', compact('blog', 'relatedBlogs'));
 

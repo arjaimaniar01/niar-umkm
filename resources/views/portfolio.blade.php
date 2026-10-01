@@ -52,7 +52,7 @@
                 <!-- 2-COLUMN PROJECT GRID -->
                 <div class="" id="projects-wrapper">
                     <div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg" id="article-grid">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="article-grid">
                             <!-- CARDS -->
                             @foreach ($projects as $project)
                                 <x-portfoliocard :project="$project" />

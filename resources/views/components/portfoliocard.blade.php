@@ -28,7 +28,7 @@
         <div class="pt-space-sm space-y-space-sm">
             <a class="w-full h-11 rounded-xl bg-primary/10 hover:bg-primary hover:text-on-primary text-primary font-label-ui text-label-ui flex items-center justify-center gap-2 transition-all"
                 href="{{ $project->link }}" target="blank">
-                <span class="text-sm">{{ $project->link }}</span>
+                <span class="text-sm"> Kunjungi website </span>
                 <span class="material-symbols-outlined text-[10px]">arrow_forward</span>
             </a>
         </div>
