@@ -12,7 +12,8 @@
         "filament/forms": "^5.8",
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
-        "mews/purifier": "^3.4"
+        "mews/purifier": "^3.4",
+        "rpillz/laravel-visitor": "^1.1"
     },
     "require-dev": {
         "doctrine/dbal": "^4.4",

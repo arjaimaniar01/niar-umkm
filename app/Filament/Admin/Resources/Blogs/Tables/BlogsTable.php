@@ -44,7 +44,7 @@ class BlogsTable
             ->recordActions([
                 EditAction::make(),
             ])
-             ->toolbarActions([
+            ->toolbarActions([
                 BulkActionGroup::make([
                     DeleteBulkAction::make(),
                 ]),

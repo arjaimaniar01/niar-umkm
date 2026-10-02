@@ -17,18 +17,3 @@ public function index()
     return view('home');
 }
 
-public function show($slug)
-{
-    $blog = Blog::where('slug', $slug)->firstOrFail();
-
-    SEOTools::setTitle(
-        $blog->meta_title ?: $blog->title
-    );
-
-    SEOTools::setDescription(
-        $blog->meta_description
-        ?: Str::limit(strip_tags($blog->content), 160)
-    );
-
-    return view('blog.show', compact('blog'));
-}

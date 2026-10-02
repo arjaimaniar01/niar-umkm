@@ -13,10 +13,17 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 class CategoryResource extends Resource
 {
     protected static ?string $model = Category::class;
+
+    //setting navigation group
+    protected static string|UnitEnum|null $navigationGroup = 'Blog Management';
+    protected static ?string $navigationLabel = 'Categories';
+
+    //end setting navigation group
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 

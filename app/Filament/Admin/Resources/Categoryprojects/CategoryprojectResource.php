@@ -13,12 +13,18 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 use Filament\Tables\Columns\TextColumn;
 
 class CategoryprojectResource extends Resource
 {
     protected static ?string $model = Categoryproject::class;
+
+    //setting navigation group
+    protected static string|UnitEnum|null $navigationGroup = 'Project Management';
+    protected static ?string $navigationLabel = 'Category Projects';
+    //end setting navigation group
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
@@ -32,6 +38,9 @@ class CategoryprojectResource extends Resource
         return $table
         ->columns([
             TextColumn::make('name')
+                ->limit(30)
+                ->searchable(),
+            TextColumn::make('slug')
                 ->limit(30)
                 ->searchable(),
         ]);

@@ -17,11 +17,18 @@ use Filament\Tables\Columns\TextColumn;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
+use UnitEnum;
 
 
 class TagResource extends Resource
 {
     protected static ?string $model = Tag::class;
+
+    //setting navigation group
+    protected static string|UnitEnum|null $navigationGroup = 'Blog Management';
+    protected static ?string $navigationLabel = 'Tags';
+
+    //end setting navigation group
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
