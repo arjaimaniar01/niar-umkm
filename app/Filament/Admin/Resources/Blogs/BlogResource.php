@@ -79,4 +79,5 @@ class BlogResource extends Resource
             'edit' => EditBlog::route('/{record}/edit'),
         ];
     }
+    
 }

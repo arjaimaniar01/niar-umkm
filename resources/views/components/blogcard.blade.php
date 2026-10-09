@@ -21,10 +21,10 @@
     </div>
     <div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md border border-[1px]">
         <div class="space-y-2">
-            <h3
+            <a href="{{ route('singleblog', $slug) }}"
                 class="font-headline-xs text-headline-sm text-on-surface font-bold leading-snug group-hover:text-primary transition-colors">
                 {{ Str::limit(strip_tags($title), 50) }}
-            </h3>
+            </a>
             <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
                 {{ Str::limit(strip_tags($content), 120) }}
             </p>

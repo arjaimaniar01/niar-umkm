@@ -9,6 +9,7 @@ use Filament\Schemas\Schema;
 use Filament\Forms\Components\Select;
 use illuminate\Support\Str;
 use Filament\Forms\Components\RichEditor;
+use Parallax\FilamentComments\Infolists\Components\CommentsEntry;
 
 class BlogForm
 {
@@ -59,5 +60,12 @@ class BlogForm
                     ->unique(ignoreRecord: true)
                     ->maxLength(255),
                             ]);
+    }
+    //comment section
+    public static function infolist(Infolist $infolist): Infolist{
+        return $infolist
+            ->schema([
+                CommentsEntry::make('filament_comments'),
+            ]);
     }
 }

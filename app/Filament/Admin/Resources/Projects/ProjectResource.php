@@ -24,6 +24,7 @@ class ProjectResource extends Resource
     //setting navigation group
     protected static string|UnitEnum|null $navigationGroup = 'Project Management';
     protected static ?string $navigationLabel = 'Projects';
+    protected static ?int $navigationSort = 1;
     //end setting navigation group
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedFolder;

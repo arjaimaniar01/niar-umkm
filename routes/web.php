@@ -2,20 +2,23 @@
 
 use Illuminate\Support\Facades\Route;
 use Illuminate\Http\Request;
+
 use App\Models\Blog;
 use App\Models\Category;
 use App\Models\Tag;
 use App\Models\Project;
 use App\Models\Categoryproject;
+use App\Models\BlogComment;
+
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\BlogCommentController;
+
 use Artesaos\SEOTools\Facades\SEOTools;
 
 use App\Http\Controllers\CategoryController;
 
-Route::get('/', function () {
-    SEOTools::setTitle('UMKM Web Kita');
-    SEOTools::setDescription('Website resmi UMKM Web Kita');
-    return view('home');
-});
+Route::get('/', [HomeController::class, 'index']) ->name('home');
+
 
 Route::get('/portfolio', function (Request $request) {
     $category = $request->query('category');
@@ -95,3 +98,6 @@ Route::get('/blog/{slug}', function ($slug) {
     return view ('singleblog', compact('blog', 'relatedBlogs'));
 
 })->name('singleblog');
+
+Route::post('/artikel/{blog}/komentar', [BlogCommentController::class, 'store'])
+    ->name('blog.comment.store');

@@ -4,6 +4,7 @@ namespace App\Filament\Admin\Widgets;
 
 use App\Models\Blog;
 use App\Models\User;
+use App\Models\BlogComment;
 
 use Filament\Widgets\StatsOverviewWidget as ChartWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
@@ -21,6 +22,11 @@ class StatsOverview extends ChartWidget
             Stat::make('Total Pengguna', User::count())
             ->description('Pengguna yang terdaftar')
             ->color('primary'),
+
+            Stat::make('Total Komentar', BlogComment::count())
+            ->description('Komentar yang diterbitkan')
+            ->color('warning'),
+
         ];
     }
 

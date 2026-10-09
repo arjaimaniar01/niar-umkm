@@ -8,7 +8,6 @@
           <!-- Badge -->
           <div
             class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-md shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
             Harga Layanan
           </div>
           <!-- Main Headline -->

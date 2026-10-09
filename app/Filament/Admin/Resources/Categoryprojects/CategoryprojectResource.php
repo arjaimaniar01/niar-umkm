@@ -24,6 +24,7 @@ class CategoryprojectResource extends Resource
     //setting navigation group
     protected static string|UnitEnum|null $navigationGroup = 'Project Management';
     protected static ?string $navigationLabel = 'Category Projects';
+    protected static ?int $navigationSort = 2;
     //end setting navigation group
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
