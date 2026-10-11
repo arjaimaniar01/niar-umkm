@@ -8,10 +8,6 @@
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
             <!-- Hero Copy -->
             <div class="lg:col-span-6 space-y-space-lg">
-              <div
-                class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase tracking-wider">
-                Layanan Kami
-              </div>
               <h1 class="font-display text-display tracking-tight text-on-surface">
                 Solusi Digital untuk Membantu <span class="text-primary-container">Bisnis Berkembang</span>
               </h1>

@@ -5,10 +5,6 @@
         <!-- SECTION 1: PORTFOLIO HERO -->
         <section class="w-full py-space-3xl bg-surface-container-lowest">
             <div class="max-w-[1200px] mx-auto px-6 text-center flex flex-col items-center">
-                <div
-                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm tracking-wider uppercase mb-space-md">
-                    Our Work
-                </div>
                 <h1 class="font-display text-display max-w-3xl text-on-surface tracking-tight mb-space-md">
                     Solusi Digital yang Kami Bangun
                 </h1>
@@ -30,7 +26,7 @@
                 </div>
             </div>
         </section>
-        <!-- SECTION 3: PORTFOLIO FILTER & 4: PROJECT GRID (Unified Container) -->
+        <!-- SECTION 2: PORTFOLIO FILTER & 4: PROJECT GRID (Unified Container) -->
         <section class="w-full py-space-3xl bg-surface-container-lowest" id="projects-grid">
             <div class="max-w-[1200px] mx-auto px-6">
                 <!-- Section Title Header -->
@@ -62,13 +58,13 @@
                 </div>
 
         </section>
-        <!-- SECTION 5: RESULTS / OUR APPROACH (Dark Corporate Section) -->
+        <!-- SECTION 3: RESULTS / OUR APPROACH (Dark Corporate Section) -->
         <section class="w-full py-space-3xl bg-inverse-surface text-inverse-on-surface my-space-md">
             <div class="max-w-[1200px] mx-auto px-6">
                 <div class="flex flex-col gap-space-2xl">
                     <div class="max-w-2xl">
                         <span
-                            class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider inline-block mb-space-sm">
+                            class="px-3 py-1 rounded-full text-on-primary font-label-sm text-label-sm uppercase font-bold tracking-wider inline-block mb-space-sm">
                             Our Approach
                         </span>
                         <h2 class="font-headline-xl text-headline-xl text-white tracking-tight">
@@ -134,12 +130,12 @@
                 </div>
             </div>
         </section>
-        <!-- SECTION 6: HOW WE BUILD (From Idea to Solution) -->
+        <!-- SECTION 4: HOW WE BUILD (From Idea to Solution) -->
         <section class="w-full py-space-3xl bg-surface-container-lowest">
             <div class="max-w-[1200px] mx-auto px-6">
                 <div class="text-center max-w-2xl mx-auto mb-space-2xl">
                     <span
-                        class="px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase font-bold tracking-wider inline-block mb-space-sm">
+                        class="px-3 py-1 rounded-full text-primary font-label-sm text-label-sm uppercase font-bold tracking-wider inline-block mb-space-sm">
                         From Idea To Solution
                     </span>
                     <h2 class="font-headline-xl text-headline-xl text-on-surface">Bagaimana Kami Mengerjakan Project</h2>
@@ -189,13 +185,13 @@
                 </div>
             </div>
         </section>
-        <!-- SECTION 7: LARGE ORANGE CTA SECTION -->
+        <!-- SECTION 5: LARGE ORANGE CTA SECTION -->
         <section class="w-full py-space-3xl bg-surface">
             <div class="max-w-[1200px] mx-auto px-6">
                 <div
                     class="w-full bg-primary-container text-on-primary rounded-3xl p-8 lg:p-16 text-center shadow-lg flex flex-col items-center">
                     <span
-                        class="px-3 py-1 rounded-full bg-white/20 text-white font-label-sm text-label-sm uppercase font-bold tracking-wider mb-space-md">
+                        class="px-3 py-1 rounded-full text-white font-label-sm text-label-sm uppercase font-bold tracking-wider mb-space-md">
                         Have A Project?
                     </span>
                     <h2

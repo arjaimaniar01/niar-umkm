@@ -10,11 +10,6 @@
         <!-- 1. BLOG HERO & FILTER SECTION -->
         <section class="w-full max-w-[1240px] mx-auto px-gutter pt-space-2xl pb-space-xl">
           <div class="flex flex-col items-center text-center max-w-3xl mx-auto">
-            <!-- Badge -->
-            <div
-              class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm tracking-wide uppercase mb-space-md shadow-sm">
-              <span>Wawasan Bisnis Nusantara</span>
-            </div>
             <!-- Headline -->
             <h1
               class="font-display text-display max-sm:text-display-mobile text-on-surface tracking-tight leading-tight">

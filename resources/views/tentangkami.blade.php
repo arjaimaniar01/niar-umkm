@@ -7,10 +7,6 @@
         <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <!-- Left Column -->
           <div class="lg:col-span-7 flex flex-col items-start">
-            <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-6">
-              TENTANG KAMI
-            </span>
             <h1 class="font-display text-display text-on-surface tracking-tight leading-tight mb-6">
               Membantu Bisnis Bertumbuh <span class="text-primary-container">Melalui Teknologi</span>
             </h1>
@@ -162,10 +158,6 @@
           </div>
           <!-- Right Column: Story Text -->
           <div class="lg:col-span-6 flex flex-col items-start">
-            <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-4">
-              CERITA KAMI
-            </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-6">
               Berawal dari Satu Tujuan: Membuat Teknologi Lebih Berguna untuk Bisnis
             </h2>
@@ -196,7 +188,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="text-center max-w-2xl mx-auto mb-14">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-3">
+              class="inline-flex items-center px-3 py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-3">
               WHAT WE DO
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
@@ -313,7 +305,7 @@
           <!-- Left Column -->
           <div class="lg:col-span-7">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container/20 text-primary-container font-label-sm uppercase tracking-wider mb-4">
+              class="inline-flex items-center py-1 rounded-full text-primary-container font-label-sm uppercase tracking-wider mb-4">
               OUR MISSION
             </span>
             <h2 class="font-headline-xl text-headline-xl text-surface-container-lowest tracking-tight mb-6">
@@ -344,7 +336,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="text-center max-w-2xl mx-auto mb-16">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-3">
+              class="inline-flex items-center py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-3">
               OUR APPROACH
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
@@ -407,7 +399,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="max-w-2xl mb-12">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-lowest text-primary-container font-label-sm uppercase tracking-wider mb-3 shadow-sm">
+              class="inline-flex items-center py-1 rounded-full text-primary-container font-label-sm uppercase tracking-wider mb-3 shadow-sm">
               WHY US
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
@@ -493,7 +485,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="text-center max-w-2xl mx-auto mb-12">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-3">
+              class="inline-flex items-center px-3 py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-3">
               OUR TOOLS
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
@@ -562,7 +554,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="text-center max-w-2xl mx-auto mb-14">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-3">
+              class="inline-flex items-center px-3 py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-3">
               WHO WE HELP
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
@@ -656,7 +648,7 @@
         <div class="max-w-[1200px] mx-auto px-6">
           <div class="text-center max-w-2xl mx-auto mb-14">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-3">
+              class="inline-flex items-center px-3 py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-3">
               OUR VALUES
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
@@ -720,7 +712,7 @@
           <!-- Right: Biography & Expertise -->
           <div class="lg:col-span-7 flex flex-col items-start">
             <span
-              class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm uppercase tracking-wider mb-4">
+              class="inline-flex items-center py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-4">
               BEHIND THE WORK
             </span>
             <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">

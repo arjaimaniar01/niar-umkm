@@ -5,11 +5,6 @@
       <!-- SECTION 1: PRICING HERO -->
       <section class="w-full bg-surface py-space-3xl relative overflow-hidden">
         <div class="max-w-[1200px] mx-auto px-margin-mobile lg:px-margin text-center">
-          <!-- Badge -->
-          <div
-            class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-md shadow-sm">
-            Harga Layanan
-          </div>
           <!-- Main Headline -->
           <h1
             class="font-display text-display-mobile lg:text-display text-on-surface tracking-tight max-w-4xl mx-auto leading-tight">

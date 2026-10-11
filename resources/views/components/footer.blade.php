@@ -14,16 +14,19 @@
         <div class="flex flex-col gap-space-sm">
           <h4 class="font-label-md text-label-md text-on-surface font-bold tracking-wide uppercase mb-space-xs">Layanan
             Utama</h4><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Pengembangan Website &amp; Portal</a>
+            data-path="layanan" href="/layanan/#layanan-web">Pengembangan Website &amp; Portal</a>
             <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Chatbot AI</a>
+            data-path="layanan" href="/layanan/#layanan-chatbot">Chatbot AI</a>
             <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Otomasi Operasional Bisnis</a>
+            data-path="layanan" href="/layanan/#layanan-automation">Otomasi Operasional Bisnis</a>
             <a
             class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
-            data-path="layanan" href="#">Audit &amp; Optimasi Kecepatan</a>
+            data-path="layanan" href="/layanan/#layanan-application">Web Application</a>
+            <a
+            class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+            data-path="layanan" href="/layanan/#layanan-maintenance">Website Maintenance</a>
         </div>
         <div class="flex flex-col gap-space-sm">
           <h4 class="font-label-md text-label-md text-on-surface font-bold tracking-wide uppercase mb-space-xs">Navigasi
