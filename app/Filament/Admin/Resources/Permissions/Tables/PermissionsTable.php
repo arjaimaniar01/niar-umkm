@@ -14,7 +14,10 @@ class PermissionsTable
     {
         return $table
             ->columns([
-                TextColumn::make('name'),
+                TextColumn::make('name')
+                    ->label('Permission Name')
+                    ->sortable()
+                    ->searchable(),
                 TextColumn::make('created_at')->dateTime(),
             ])
             ->filters([

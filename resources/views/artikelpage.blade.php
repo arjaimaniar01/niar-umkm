@@ -20,21 +20,7 @@
               Pelajari cara memanfaatkan website profesional, toko online, sistem POS, automation workflow, dan AI
               cerdas untuk membantu bisnis Anda beroperasi lebih efisien dengan hasil terukur.
             </p>
-            <!-- Search Bar -->
-            <div class="w-full max-w-xl mt-space-xl relative">
-              <div
-                class="relative flex items-center shadow-[0_4px_20px_rgba(17,17,17,0.06)] rounded-xl overflow-hidden bg-surface-container-lowest">
-                <span class="material-symbols-outlined text-outline ml-space-md text-[22px]">search</span>
-                <input
-                  class="w-full h-14 pl-space-sm pr-space-xl font-body-md text-body-md text-on-surface bg-transparent focus:outline-none placeholder:text-outline/70"
-                  id="article-search" placeholder="Cari artikel seputar website, POS, automation, chatbot..."
-                  type="text" />
-                <button
-                  class="absolute right-2 px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-all flex items-center gap-1 shadow-sm">
-                  <span>Cari</span>
-                </button>
-              </div>
-            </div>
+            
             <!-- Category Filter Chips -->
             <div id="blogposts" class="w-full mt-space-lg flex flex-wrap items-center justify-center gap-space-xs sm:gap-space-sm"
               id="category-chips">

@@ -26,6 +26,7 @@ class BlogResource extends Resource
     protected static string|UnitEnum|null $navigationGroup = 'Blog Management';
 
     protected static ?string $navigationLabel = 'Blogs';
+    
     //end setting navigation group
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
