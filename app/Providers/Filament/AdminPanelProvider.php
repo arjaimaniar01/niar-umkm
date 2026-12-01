@@ -24,6 +24,9 @@ class AdminPanelProvider extends PanelProvider
     {
         return $panel
             ->id('admin')
+            ->brandName('UMKM Web Kita')
+            ->brandLogo(asset('images/umkm-web-kita_Logo.png'))
+            ->brandLogoHeight('2.5rem')
             ->path('admin')
             ->login()
             ->favicon(asset('images/umkm-web-kita_Favicon.png'))

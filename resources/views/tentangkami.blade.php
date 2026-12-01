@@ -691,63 +691,7 @@
           </div>
         </div>
       </section>
-      <!-- ================= SECTION 10: BEHIND THE WORK ================= -->
-      <section class="w-full bg-surface py-space-3xl">
-        <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <!-- Left: Portrait Photo Container -->
-          <div class="lg:col-span-5 relative">
-            <div class="rounded-2xl overflow-hidden shadow-lg bg-surface-container-lowest relative">
-              <img alt="Niar - Founder &amp; Lead Developer Nusantara Digital Agency"
-                class="w-full h-auto object-cover aspect-square"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2_Mc7J6q6dmn8aF5Rn87P1HGs_mq-fOzIYa9ohc-KOmiQ5GaxBg98Uiq6NU87zgxFcUhpIMPSID2hpfcMuiIHDh7ZMaUD9QmurhDhVLHcgf4W-VmWpBPm_tro4rDoGISQdGS34SwmZzkiqYZmv4wj73TzAsS_uLqcBgrFdOX0hWBpJ7Jyo_n5fwuhP5qYQTt3AEm4WCZPO75l9YcdvyrMXHe7Qvxt-ARffuMVgJH7GyQJztvL18p2uw" />
-              <div
-                class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2.5 rounded-xl shadow-sm flex items-center justify-between">
-                <span class="font-label-md text-on-surface font-semibold">Niar</span>
-                <span class="font-label-sm px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-bold">
-                  Founder &amp; Lead Developer
-                </span>
-              </div>
-            </div>
-          </div>
-          <!-- Right: Biography & Expertise -->
-          <div class="lg:col-span-7 flex flex-col items-start">
-            <span
-              class="inline-flex items-center py-1 rounded-full text-primary font-label-sm uppercase tracking-wider mb-4">
-              BEHIND THE WORK
-            </span>
-            <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-4">
-              Orang di Balik Solusi Digital Kami
-            </h2>
-            <div class="mb-4">
-              <span class="font-headline-md text-headline-md text-on-surface font-bold">Niar</span>
-              <span class="font-body-md text-body-md text-primary-container block font-medium">Web Developer &amp;
-                Automation Specialist</span>
-            </div>
-            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mb-6">
-              Berfokus pada pengembangan website dan automation untuk membantu bisnis membangun sistem digital yang
-              lebih efektif, terstruktur, dan mudah digunakan.
-            </p>
-            <!-- Expertise Pill Tags -->
-            <div class="flex flex-wrap gap-2.5 mb-8">
-              <span class="px-3 py-1.5 rounded-lg bg-surface-container-high font-label-sm text-on-surface">Website
-                Development</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-surface-container-high font-label-sm text-on-surface">E-commerce</span>
-              <span class="px-3 py-1.5 rounded-lg bg-surface-container-high font-label-sm text-on-surface">Web
-                Application</span>
-              <span class="px-3 py-1.5 rounded-lg bg-surface-container-high font-label-sm text-on-surface">Business
-                Automation</span>
-              <span class="px-3 py-1.5 rounded-lg bg-surface-container-high font-label-sm text-on-surface">System
-                Integration</span>
-            </div>
-            <!-- CTA Link -->
-            <a class="font-label-md text-label-md text-primary-container font-bold inline-flex items-center gap-2 hover:gap-3 transition-all"
-              data-path="konsultasi" href="#">
-              Diskusikan Project <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-            </a>
-          </div>
-        </div>
-      </section>
+      
       <!-- ================= SECTION 11: FINAL CTA ================= -->
       <section class="w-full bg-primary-container py-20 text-center">
         <div class="max-w-[1200px] mx-auto px-6 flex flex-col items-center">
@@ -762,11 +706,11 @@
           </p>
           <div class="flex flex-wrap items-center justify-center gap-4">
             <a class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-[#111111] hover:bg-black text-surface-container-lowest font-label-md text-label-md shadow-md transition-all"
-              data-path="konsultasi" href="#">
+              data-path="konsultasi" href="https://wa.me/6285117621116">
               Konsultasi Gratis
             </a>
             <a class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-[#111111] font-label-md text-label-md shadow-md transition-all"
-              data-path="portfolio" href="#">
+              data-path="portfolio" href="/portfolio">
               Lihat Portfolio
             </a>
           </div>

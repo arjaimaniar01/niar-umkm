@@ -889,7 +889,7 @@
               </div>
               <div class="pt-space-xs">
                 <a class="inline-flex items-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-lg py-3 rounded-lg shadow-sm transition-all"
-                  href="https://wa.me/62812000000">
+                  href="https://wa.me/6285117621116">
                   Coba Demo AI Chatbot Sekarang →
                 </a>
               </div>
@@ -924,7 +924,7 @@
               </p>
               <div class="pt-space-sm w-full sm:w-auto">
                 <a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-2xl py-4 rounded-xl shadow-xl shadow-primary-container/25 text-base font-bold transition-all"
-                  href="https://wa.me/62812000000" target="_blank">
+                  href="https://wa.me/6285117621116" target="_blank">
                   <span class="material-symbols-outlined text-[24px]">chat</span>
                   Chat WhatsApp - Bebas Biaya Konsultasi
                 </a>

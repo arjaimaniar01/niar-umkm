@@ -25,7 +25,7 @@
               </p>
               <div class="flex flex-wrap items-center gap-space-md pt-space-xs w-full sm:w-auto">
                 <a class="inline-flex items-center justify-center gap-space-sm bg-primary-container hover:bg-secondary text-on-primary font-label-md text-label-md px-space-xl py-3.5 rounded-lg shadow-lg shadow-primary-container/20 transition-all duration-200"
-                  href="https://wa.me/62812000000" target="_blank">
+                  href="https://wa.me/6285117621116" target="_blank">
                   <span class="material-symbols-outlined text-[20px]">chat</span>
                   Konsultasi Gratis
                 </a>
@@ -310,7 +310,7 @@
               </p>
             </div>
             <a class="inline-flex items-center gap-space-xs font-label-md text-label-md text-primary font-bold whitespace-nowrap hover:text-secondary"
-              href="https://wa.me/62812000000">
+              href="https://wa.me/6285117621116">
               Konsultasi Custom System →
             </a>
           </div>
@@ -683,7 +683,7 @@
           <!-- Action Buttons -->
           <div class="flex flex-wrap items-center justify-center gap-space-md pt-space-xs">
             <a class="inline-flex items-center gap-2 bg-on-background hover:bg-inverse-surface text-on-primary font-headline-sm text-label-md px-space-2xl py-4 rounded-xl shadow-xl hover:-translate-y-0.5 transition-all"
-              href="#">
+              href="https://wa.me/6285117621116">
               <span class="material-symbols-outlined text-[20px]">chat</span>
               Konsultasi Gratis via WhatsApp
             </a>

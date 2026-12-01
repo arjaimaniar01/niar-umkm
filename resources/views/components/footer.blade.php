@@ -48,9 +48,9 @@
             hari ini melalui kanal responsif kami.</p>
           <div class="flex flex-col gap-space-xs"><a
               class="inline-flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-highest text-on-surface hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors"
-              href="https://wa.me/62812000000" target="_blank"><span
+              href="https://wa.me/6285117621116" target="_blank"><span
                 class="material-symbols-outlined text-primary text-[20px]">chat</span><span
-                class="font-label-md text-label-md">WhatsApp: +62 812-0000-000</span></a>
+                class="font-label-md text-label-md">WhatsApp: +62 851-1762-1116</span></a>
             <div
               class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm px-space-xs pt-space-xs">
               <span class="material-symbols-outlined text-[18px]">schedule</span><span>Senin - Jumat: 08:30 - 17:30

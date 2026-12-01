@@ -52,7 +52,7 @@
         <div class="flex items-center gap-space-md">
             <a
                 class="inline-flex items-center justify-center bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-space-sm rounded-lg hover:bg-primary transition-all shadow-[0_2px_4px_rgba(17,17,17,0.04)]"
-                href="#">
+                href="https://wa.me/6285117621116">
                 Konsultasi Gratis
             </a>
         </div>

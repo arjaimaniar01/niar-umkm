@@ -19,7 +19,11 @@ class BlogForm
             ->components([
                 TextInput::make('title')
                     ->required()
-                    ->maxLength(255),
+                    ->maxLength(255)
+                    ->live(onBlur: true)
+                    ->afterStateUpdated(function ($state, callable $set) {
+                        $set('slug', Str::slug($state));
+                    }),
                 RichEditor::make('content')
                     ->required()
                     ->fileAttachmentsDisk('public')

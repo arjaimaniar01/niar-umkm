@@ -44,6 +44,96 @@
         ::-webkit-scrollbar {
             display: none;
         }
+
+        .blog-content {
+            color: #374151;
+            font-size: 1.0625rem;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .blog-content h2,
+        .blog-content h3 {
+            color: #1c1b1b;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .blog-content h2 {
+            font-size: clamp(1.5rem, 3vw, 1.875rem);
+            margin: 2.5rem 0 1rem;
+        }
+
+        .blog-content h3 {
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+            margin: 2rem 0 0.75rem;
+        }
+
+        .blog-content h2:first-child,
+        .blog-content h3:first-child {
+            margin-top: 0;
+        }
+
+        .blog-content p {
+            margin: 0 0 1.25rem;
+        }
+
+        .blog-content ul,
+        .blog-content ol {
+            margin: 0 0 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .blog-content ul {
+            list-style: disc;
+        }
+
+        .blog-content ol {
+            list-style: decimal;
+        }
+
+        .blog-content li + li {
+            margin-top: 0.4rem;
+        }
+
+        .blog-content blockquote {
+            border-left: 4px solid #ff6b00;
+            margin: 1.75rem 0;
+            padding: 0.25rem 0 0.25rem 1rem;
+            color: #5a4136;
+        }
+
+        .blog-content a {
+            color: #a04100;
+            text-decoration: underline;
+            text-underline-offset: 0.2em;
+        }
+
+        .blog-content img {
+            border-radius: 0.75rem;
+            height: auto;
+            margin: 1.5rem auto;
+            max-width: 100%;
+        }
+
+        .blog-content table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
+        .blog-content th,
+        .blog-content td {
+            border: 1px solid #e5e7eb;
+            padding: 0.5rem 0.75rem;
+            text-align: left;
+        }
+
+        .blog-content th {
+            background: #f6f3f2;
+            font-weight: 600;
+        }
     </style>
     <script src="https://cdn.tailwindcss.com"></script>
     <script id="tailwind-config">
