@@ -1,12 +1,22 @@
-@props(['blog'])
+@props([
+    'title' => '',
+    'image' => null,
+    'category' => 'Umum',
+    'tag' => null,
+    'content' => '',
+    'userName' => 'Admin',
+    'slug' => '#',
+])
 
 <article
     class="lesson-card group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
     data-grade="12">
     <div class="relative aspect-video overflow-hidden bg-surface-container-high">
         <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            data-alt=""
-            src="{{ asset('storage/' . $image) }}" />
+            data-alt="{{ $title }}"
+           src="{{ $image ? asset('storage/' . $image) : asset('images/default.jpg') }}"/>
+        
+        @if($tag)
         <div class="absolute top-3 left-3">
             <span
                 class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary font-badge-tag text-badge-tag">
@@ -14,9 +24,11 @@
                 {{ $tag }}
             </span>
         </div>
+        @endif
+
         <div
             class="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-md bg-surface/90 text-on-surface font-badge-tag text-badge-tag backdrop-blur-sm">
-            {{ $category }}
+            {{ $category ?? 'Umum' }}
         </div>
     </div>
     <div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md border border-[1px]">
@@ -33,7 +45,7 @@
             <div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
                 <div class="flex items-center gap-2">
                     <span class="font-label-ui font-semibold text-label-ui text-on-surface">
-                        {{ $userName }}</span>
+                        {{ $userName ?? 'Admin' }}</span>
                 </div>
             </div>
             <a class="w-full h-11 rounded-xl bg-primary/10 hover:bg-primary hover:text-on-primary text-primary font-label-ui text-label-ui flex items-center justify-center gap-2 transition-all"
